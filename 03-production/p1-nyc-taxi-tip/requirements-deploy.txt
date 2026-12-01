@@ -1,0 +1,6 @@
+# Strumenti per build, deploy e test (in locale, NON nei container).
+#   uv venv .venv-deploy && uv pip install -p .venv-deploy -r requirements-deploy.txt
+sagemaker>=2.232,<3   # SDK v2: API sagemaker.workflow.* usate in pipeline/build_pipeline.py
+boto3>=1.35
+locust>=2.31
+pytest>=8

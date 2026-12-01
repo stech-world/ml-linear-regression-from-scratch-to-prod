@@ -1,0 +1,4 @@
+.terraform/
+# Lo state del bootstrap è locale e NON va perso: conservarlo (es. copia in un posto sicuro).
+# Non lo si versiona perché contiene l'email del budget.
+terraform.tfstate*

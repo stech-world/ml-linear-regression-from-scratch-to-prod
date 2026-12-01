@@ -1,0 +1,23 @@
+# Ambienti Python
+.venv/
+.venv-deploy/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Dati scaricati: si rigenerano dai notebook (02) o dalla pipeline (03)
+02-sklearn/*/data/raw/
+
+# Terraform: cartelle di lavoro locali e state (lo state vero è su S3)
+**/.terraform/
+**/.terraform-*/
+*.tfstate
+*.tfstate.*
+
+# Prodotti della build (definizioni pipeline, pacchetti del codice, risultati load test)
+03-production/*/build/
+
+# macOS / editor
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,154 @@
+{
+  "created_at": "2026-11-25T21:38:58+00:00",
+  "model": "LinearRegression ($)",
+  "ridge_alpha": null,
+  "target": "tip_usd (USD); il modello predice in dollari",
+  "test": {
+    "LinearRegression ($)": {
+      "RMSE": 1.9634,
+      "MAE": 0.6839,
+      "R2": 0.4326
+    },
+    "Dummy (media)": {
+      "RMSE": 2.6065,
+      "MAE": 1.4258,
+      "R2": -0.0
+    },
+    "Regola 15%": {
+      "RMSE": 2.0791,
+      "MAE": 0.9483,
+      "R2": 0.3637
+    },
+    "Regola 20%": {
+      "RMSE": 1.9808,
+      "MAE": 0.6199,
+      "R2": 0.4225
+    }
+  },
+  "validation": {
+    "LinearRegression ($)": {
+      "RMSE": 2.1339,
+      "MAE": 0.7027,
+      "R2": 0.4122
+    },
+    "Ridge ($)": {
+      "RMSE": 2.1343,
+      "MAE": 0.6971,
+      "R2": 0.412
+    },
+    "Regola 20%": {
+      "RMSE": 2.1376,
+      "MAE": 0.6372,
+      "R2": 0.4102
+    },
+    "LinearRegression (log)": {
+      "RMSE": 2.1529,
+      "MAE": 0.7331,
+      "R2": 0.4017
+    },
+    "Ridge (log)": {
+      "RMSE": 2.154,
+      "MAE": 0.7358,
+      "R2": 0.4011
+    },
+    "Regola 15%": {
+      "RMSE": 2.2567,
+      "MAE": 0.9722,
+      "R2": 0.3426
+    },
+    "Dummy (media)": {
+      "RMSE": 2.7834,
+      "MAE": 1.4526,
+      "R2": -0.0
+    }
+  },
+  "cv_5fold": {
+    "Dummy (media)": {
+      "RMSE media": 2.804,
+      "RMSE std": 0.2484,
+      "MAE media": 1.44,
+      "MAE std": 0.0151,
+      "R2 media": -0.0001,
+      "R2 std": 0.0
+    },
+    "Regola 20%": {
+      "RMSE media": 2.1958,
+      "RMSE std": 0.3128,
+      "MAE media": 0.6284,
+      "MAE std": 0.013,
+      "R2 media": 0.3907,
+      "R2 std": 0.0699
+    },
+    "LinearRegression ($)": {
+      "RMSE media": 2.1905,
+      "RMSE std": 0.321,
+      "MAE media": 0.6951,
+      "MAE std": 0.0128,
+      "R2 media": 0.3939,
+      "R2 std": 0.0744
+    }
+  },
+  "data": {
+    "source": "inria-soda/tabular-benchmark/reg_cat/nyc-taxi-green-dec-2016.csv",
+    "version_sha256": "61a63bd37bf5",
+    "sample_size": 100000,
+    "rows_after_cleaning": 83869,
+    "split": {
+      "train": 50321,
+      "validation": 16774,
+      "test": 16774,
+      "seed": 42
+    },
+    "cleaning": {
+      "drop_zero_tips": true,
+      "drop_duplicates": false,
+      "max_duration_min": 180,
+      "rows_removed": {
+        "amount_before_tip <= 0": 88,
+        "tip_usd < 0": 0,
+        "durata <= 0": 1067,
+        "durata > 180": 558,
+        "tip_usd = 0": 15284,
+        "TOTALE rimosse": 16131
+      }
+    }
+  },
+  "features": {
+    "input_fields": [
+      "VendorID",
+      "RatecodeID",
+      "trip_type",
+      "store_and_fwd_flag",
+      "extra",
+      "mta_tax",
+      "improvement_surcharge",
+      "passenger_count",
+      "tolls_amount",
+      "amount_before_tip",
+      "lpep_pickup_datetime_day",
+      "lpep_pickup_datetime_hour",
+      "lpep_pickup_datetime_minute",
+      "lpep_dropoff_datetime_day",
+      "lpep_dropoff_datetime_hour",
+      "lpep_dropoff_datetime_minute"
+    ],
+    "numeric": [
+      "amount_before_tip",
+      "log_amount_before_tip",
+      "tolls_amount",
+      "duration_min",
+      "passenger_count"
+    ],
+    "categorical": [
+      "RatecodeID",
+      "trip_type",
+      "VendorID",
+      "extra",
+      "mta_tax",
+      "improvement_surcharge",
+      "pickup_weekday",
+      "pickup_hour"
+    ]
+  },
+  "sklearn_version": "1.9.1"
+}

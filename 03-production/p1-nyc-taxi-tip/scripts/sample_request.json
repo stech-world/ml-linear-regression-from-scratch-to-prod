@@ -1,0 +1,18 @@
+{
+  "VendorID": 1,
+  "RatecodeID": 0,
+  "trip_type": 0,
+  "store_and_fwd_flag": 0,
+  "extra": 2,
+  "mta_tax": 2,
+  "improvement_surcharge": 2,
+  "passenger_count": 6,
+  "tolls_amount": 0.0,
+  "amount_before_tip": 17.3,
+  "lpep_pickup_datetime_day": 27,
+  "lpep_pickup_datetime_hour": 23,
+  "lpep_pickup_datetime_minute": 14,
+  "lpep_dropoff_datetime_day": 27,
+  "lpep_dropoff_datetime_hour": 23,
+  "lpep_dropoff_datetime_minute": 33
+}

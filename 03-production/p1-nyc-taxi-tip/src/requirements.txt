@@ -1,0 +1,3 @@
+# Installato automaticamente dal container di training prima di eseguire train.py.
+# pyarrow serve per leggere i Parquet; se il container lo ha già, pip non fa nulla.
+pyarrow>=16
